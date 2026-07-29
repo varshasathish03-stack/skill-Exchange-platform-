@@ -80,7 +80,6 @@ VITE_API_BASE_URL=http://localhost:8000 npm run dev -- --host 0.0.0.0 --port 300
 ```
 # final URL : http://localhost:3000/
 
-
 ## What to verify
 
 - Create a listing and confirm it persists after restarting the API server.
